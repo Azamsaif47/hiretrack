@@ -1,1 +1,0 @@
-A reproducible file digest example.

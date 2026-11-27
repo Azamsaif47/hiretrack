@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:5059:5057"]
+    environment:
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+    volumes: ["app-data:/data"]
+    restart: unless-stopped
+volumes:
+  app-data:
